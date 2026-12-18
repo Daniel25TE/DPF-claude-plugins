@@ -8,6 +8,7 @@ Internal Claude Code plugin marketplace for the DPF team.
 |---|---|
 | `ship-it` | Full PR workflow: branch, commit, rebase, push, open PR, post to Slack |
 | `log-time` | Daily Jira time logger: see your last 7 days, pick a day, fill in time per task, and submit |
+| `understand-story` | Explain a Jira story before you start it: goal, ACs and what you need to do, in parts, based only on facts |
 
 ## Setup (one-time per machine)
 

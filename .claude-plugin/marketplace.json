@@ -28,6 +28,17 @@
       },
       "source": "./plugins/log-time",
       "category": "productivity"
+    },
+    {
+      "name": "understand-story",
+      "description": "Explain a Jira story before you start it: goal, ACs and what you need to do, in parts, based only on facts",
+      "version": "1.0.0",
+      "author": {
+        "name": "DPF Team",
+        "email": ""
+      },
+      "source": "./plugins/understand-story",
+      "category": "productivity"
     }
   ]
 }

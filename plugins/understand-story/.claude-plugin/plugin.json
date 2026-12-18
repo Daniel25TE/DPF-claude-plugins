@@ -1,0 +1,13 @@
+{
+  "name": "understand-story",
+  "version": "1.0.0",
+  "description": "Explain a Jira story before you start it: goal, ACs and what you need to do, in parts, based only on facts",
+  "keywords": [
+    "jira",
+    "story",
+    "analysis",
+    "onboarding",
+    "acceptance-criteria",
+    "productivity"
+  ]
+}
